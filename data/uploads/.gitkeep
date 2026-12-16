@@ -1,0 +1,26 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# Uploaded user documents
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Generated vector index
+vectorstore/*
+!vectorstore/.gitkeep
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.log
